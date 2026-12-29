@@ -1,0 +1,5 @@
+modalidad_ahorro,universo,modalidad,n,poblacion,porcentaje,oficial_porcentaje,coincide_1_decimal
+0,18–70,Sin ahorro,4149,29108926,33.60469481026125,33.6,True
+1,18–70,Solo informal,4337,31726109,36.62609230110664,36.6,True
+2,18–70,Solo formal,1019,7062668,8.153471642553841,8.2,True
+3,18–70,Formal e informal,2874,18723902,21.615741246078272,21.6,True

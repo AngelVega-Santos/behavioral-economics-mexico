@@ -1,0 +1,21 @@
+modelo,fold,auc
+Referencia (prevalencia),1,0.5
+Referencia (prevalencia),2,0.5
+Referencia (prevalencia),3,0.5
+Referencia (prevalencia),4,0.5
+Logit socioeconómico,1,0.6945871168864445
+Logit socioeconómico,2,0.7097469845284189
+Logit socioeconómico,3,0.7506594536586569
+Logit socioeconómico,4,0.6983009158548061
+Logit integrado,1,0.736397963871428
+Logit integrado,2,0.7480532389924728
+Logit integrado,3,0.7742600569845155
+Logit integrado,4,0.7439122080912999
+Random Forest,1,0.7414017028354057
+Random Forest,2,0.7502112079642881
+Random Forest,3,0.7831007942095894
+Random Forest,4,0.746239392806644
+Gradient Boosting,1,0.7248587566212839
+Gradient Boosting,2,0.7416957591165245
+Gradient Boosting,3,0.7746199837966816
+Gradient Boosting,4,0.7384593664001378

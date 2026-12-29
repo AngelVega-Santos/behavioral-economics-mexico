@@ -1,0 +1,5 @@
+archivo,n,variables,llave,llaves_faltantes,llaves_duplicadas,filas_duplicadas
+TMODULO.csv,13502,398,LLAVEMOD,0,0,0
+TSDEM.csv,44374,17,LLAVESDE,0,0,0
+THOGAR.csv,13508,9,LLAVEHOG,0,0,0
+TVIVIENDA.csv,13303,19,LLAVEVIV,0,0,0
