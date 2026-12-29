@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this research project if you use its code or results."
+title: "Behavioral Economics and Financial Decisions in Mexico"
+authors:
+  - family-names: Vega-Santos
+    given-names: Angel
+version: 1.0.0
