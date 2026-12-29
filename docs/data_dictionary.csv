@@ -1,0 +1,54 @@
+variable,descripcion
+FAC_PER,Factor expansión de persona
+EST_DIS,Estrato diseño
+UPM_DIS,Unidad primaria de muestreo del diseño
+modalidad,"0 ninguno, 1 informal, 2 formal, 3 mixto"
+ahorro,"1 realizó cualquier ahorro, 0 no"
+P4_6_3_score,Reactivo P4_6_3 recodificado; 0–100; consultar metodología
+P4_8_1_score,Reactivo P4_8_1 recodificado; 0–100; consultar metodología
+P4_8_2_score,Reactivo P4_8_2 recodificado; 0–100; consultar metodología
+presente,Índice de orientación al presente (0–100)
+P4_1_score,Reactivo P4_1 recodificado; 0–100; consultar metodología
+P4_2_1_score,Reactivo P4_2_1 recodificado; 0–100; consultar metodología
+P4_6_4_score,Reactivo P4_6_4 recodificado; 0–100; consultar metodología
+planificacion,Índice planificación (0–100)
+P4_7_1_score,Reactivo P4_7_1 recodificado; 0–100; consultar metodología
+P4_7_2_score,Reactivo P4_7_2 recodificado; 0–100; consultar metodología
+P4_7_3_score,Reactivo P4_7_3 recodificado; 0–100; consultar metodología
+P12_1_score,Reactivo P12_1 recodificado; 0–100; consultar metodología
+P12_2_score,Reactivo P12_2 recodificado; 0–100; consultar metodología
+P12_3_score,Reactivo P12_3 recodificado; 0–100; consultar metodología
+P12_4_score,Reactivo P12_4 recodificado; 0–100; consultar metodología
+conocimiento,Índice conocimiento financiero (0–100)
+conocimiento_obj_25,Puntuación en unidades de 25 puntos; consultar metodología
+presente_gasto_25,Puntuación en unidades de 25 puntos; consultar metodología
+metas_25,Puntuación en unidades de 25 puntos; consultar metodología
+presupuesto,"1 presupuesto/registro, 0 no"
+cuentas_mentales,"1 separa dinero, 0 no; proxy"
+curso_financiero,"1 ha tomado curso, 0 no"
+insuficiencia,"1 ingresos insuficientes, 0 suficientes"
+edad,Edad conocida; 97 representa 97+; 98 faltante
+mujer,"1 mujer, 0 hombre"
+escolaridad,Categoría agrupada de NIV
+edu_secundaria,Indicador de escolaridad: secundaria; referencia primaria o menos
+edu_media,Indicador de escolaridad: media; referencia primaria o menos
+edu_superior,Indicador de escolaridad: superior; referencia primaria o menos
+ocupado,"1 posición ocupacional válida, 0 resto"
+edad10,Edad centrada en 40 y dividida entre 10
+edad10_sq,Cuadrado de edad10
+localidad,Código TLOC
+region,Código REGION
+loc_2,Indicador de categoría TLOC 2; referencia 1
+loc_3,Indicador de categoría TLOC 3; referencia 1
+loc_4,Indicador de categoría TLOC 4; referencia 1
+reg_2,Indicador de categoría REGION 2; referencia 1
+reg_3,Indicador de categoría REGION 3; referencia 1
+reg_4,Indicador de categoría REGION 4; referencia 1
+reg_5,Indicador de categoría REGION 5; referencia 1
+reg_6,Indicador de categoría REGION 6; referencia 1
+ingreso_laboral_mensual,Ingreso laboral mensualizado; no total; faltante si no disponible
+log_ingreso,log(1+ingreso laboral mensual)
+plan_x_insuf,Interacción planificación/25 x insuficiencia
+conocimiento_25,Puntuación en unidades de 25 puntos; consultar metodología
+presente_25,Puntuación en unidades de 25 puntos; consultar metodología
+planificacion_25,Puntuación en unidades de 25 puntos; consultar metodología
